@@ -99,3 +99,28 @@ Here are some useful prompts to accelerate your development.
 - **Follow existing patterns:** Please adhere to the existing coding style, naming conventions, and architectural patterns found in the project.
 - **Package Name:** The root package name is `com.aidenreed.nexus`.
 - **Kotlin & Compose:** Write idiomatic Kotlin code and follow Compose best practices.
+
+## 5. Using Tools
+
+### 5.1. GitHub Integration
+
+Gemini can interact with GitHub repositories. You can ask it to perform actions like creating issues, searching for code, and more.
+
+*   **"Create a new issue in the `cmp-nexus` repository titled 'Add user profile screen' with the description 'Implement the user profile screen as per the design mockups.'"**
+    *Use this to create new issues in the project.*
+
+*   **"Search for `Greeting` in the `aidenreed/cmp-nexus` repository."**
+    *Use this to find code within the repository.*
+
+*   **"List the open pull requests for `aidenreed/cmp-nexus`."**
+    *Use this to get a list of open PRs.*
+
+### 5.2. Fetching Library Documentation (Context7)
+
+Gemini can fetch documentation for various libraries using Context7.
+
+*   **"Get the documentation for `Ktor` on the topic of 'routing'."**
+    *Use this to get documentation for a library. Gemini will first resolve the library name to a specific ID and then fetch the docs.*
+
+*   **"Find docs for `kotlinx.serialization`."**
+    *A simpler way to ask for documentation.*
